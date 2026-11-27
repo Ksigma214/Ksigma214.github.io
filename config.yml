@@ -46,7 +46,7 @@ params:
     profileMode:
           enabled: true
           title: Kai SUN (孙凯)
-          subtitle: "I am a PhD student in Economics at [ESSEC Business School](https://www.essec.edu/en/pages/economics-department/) & [Thema research center](https://thema-cergy.eu/), supervised by Prof. [François Le Grand](https://francois-le-grand.com/). <br> I’m interested in public debt and banking regulation. More specifically, I use theory and data to study how fiscal and financial institutions shape who bears risk, how households, firms, and banks respond to that allocation of risk, and what their responses imply for the aggregate economy. <br> Before the PhD, I completed the Master APE at the Paris School of Economics."
+          subtitle: "I am a PhD student in Economics at [ESSEC Business School](https://www.essec.edu/en/pages/economics-department/) & [Thema research center](https://thema-cergy.eu/), supervised by Prof. [François Le Grand](https://francois-le-grand.com/). <br> I’m interested in public debt and banking regulation. More specifically, I use theory and data to study how fiscal and financial institutions shape who bears risk, and what that implies for the aggregate economy. <br> Before starting my PhD, I did the Master APE program at the Paris School of Economics."
           imageUrl: "kai.jpeg"
           imageWidth: 160
           imageHeight: 160
